@@ -1,0 +1,31 @@
+Earth = 1.00
+Mercury = .90
+Venus = .91
+Mars = .38
+Jupiter = 2.34
+Saturn = 1.06
+Uranus = .92
+Neptune = 1.19
+Pluto = .063
+
+weight = 115
+
+Earth_weight = Earth * weight
+Mercury_weight = Mercury * weight
+Venus_weight = Venus * weight
+Mars_weight = Mars * weight
+Jupiter_weight = Jupiter * weight
+Saturn_weight = Saturn * weight
+Uranus_weight = Uranus * weight
+Neptune_weight = Neptune * weight
+Pluto_weight = Pluto * weight
+
+print(Earth_weight)
+print(Mercury_weight)
+print(Venus_weight)
+print(Mars_weight)
+print(Jupiter_weight)
+print(Saturn_weight)
+print(Uranus_weight)
+print(Neptune_weight)
+print(Pluto_weight)
